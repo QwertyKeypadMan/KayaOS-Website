@@ -1,12 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <title>Benim Sitem</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="KayaOS — bağımsız bir işletim sistemi projesi.">
+  <title>KayaOS — An independent operating system</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Merhaba Dünya!</h1>
-    <p>İlk GitHub Pages sitem.</p>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="KayaOS ana sayfa">
+      <svg class="brand-mark" viewBox="0 0 52 48" aria-hidden="true">
+        <circle cx="14" cy="12" r="10" />
+        <circle cx="38" cy="12" r="10" />
+        <circle cx="26" cy="36" r="10" />
+      </svg>
+      <span>KAYA<span class="brand-light">OS</span></span>
+    </a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#about">Hakkında</a>
+      <a href="#principles">Yaklaşım</a>
+      <a href="#project">Proje</a>
+    </nav>
+    <a class="header-link" href="https://github.com/qwertykeypadman" target="_blank" rel="noreferrer">
+      GitHub <span aria-hidden="true">↗</span>
+    </a>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BAĞIMSIZ BİR İŞLETİM SİSTEMİ PROJESİ</p>
+        <h1>Farklı bir<br><span>temelden.</span></h1>
+        <p class="hero-description">
+          KayaOS, kendi yolunu çizen bağımsız bir işletim sistemi projesidir.
+          Bir fikrin kodla şekillenen yolculuğu.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#about">Projeyi keşfet <span>↓</span></a>
+          <a class="text-link" href="https://github.com/qwertykeypadman" target="_blank" rel="noreferrer">GitHub'da incele <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="KayaOS üç daireli logosu">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <svg class="hero-logo" viewBox="0 0 420 390" role="img" aria-label="Üç daireden oluşan KayaOS sembolü">
+          <circle cx="125" cy="112" r="91"/>
+          <circle cx="295" cy="112" r="91"/>
+          <circle cx="210" cy="278" r="91"/>
+        </svg>
+        <span class="art-index">K / 01</span>
+      </div>
+      <div class="hero-bottom">
+        <span>01 — TANITIM</span>
+        <span>SCROLL TO EXPLORE <span class="scroll-arrow">↓</span></span>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-label"><span>01</span> / HAKKINDA</div>
+      <div class="intro-content">
+        <h2>Bir işletim sisteminden<br>fazlası: <span>bir geliştirme yolculuğu.</span></h2>
+        <p>
+          KayaOS, sıfırdan bir işletim sistemi geliştirme fikriyle ortaya çıktı.
+          Tasarımından altyapısına kadar kendi karakterini oluşturmayı hedefleyen
+          bağımsız bir yazılım projesi.
+        </p>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-inner">
+        <svg class="statement-mark" viewBox="0 0 52 48" aria-hidden="true">
+          <circle cx="14" cy="12" r="10"/><circle cx="38" cy="12" r="10"/><circle cx="26" cy="36" r="10"/>
+        </svg>
+        <p>Her şey<br><span>bir satır kodla</span><br>başlar.</p>
+        <span class="statement-caption">KAYAOS / DEVELOPMENT</span>
+      </div>
+    </section>
+
+    <section class="principles section-wrap" id="principles">
+      <div class="section-label"><span>02</span> / YAKLAŞIM</div>
+      <div class="principles-heading">
+        <h2>Az söz.<br><span>Net hedef.</span></h2>
+        <p>KayaOS'un merkezinde öğrenmek, üretmek ve sistemin nasıl çalıştığını en temel seviyede anlamak var.</p>
+      </div>
+      <div class="principle-list">
+        <article class="principle">
+          <span class="principle-number">01</span>
+          <div><h3>Bağımsızlık</h3><p>Hazır bir masaüstü görünümünden ibaret olmayan, kendi kimliğini oluşturan bir proje.</p></div>
+          <span class="principle-symbol">↗</span>
+        </article>
+        <article class="principle">
+          <span class="principle-number">02</span>
+          <div><h3>Temelden geliştirme</h3><p>İşletim sistemi geliştirme sürecini katman katman ele alan bir yaklaşım.</p></div>
+          <span class="principle-symbol">↗</span>
+        </article>
+        <article class="principle">
+          <span class="principle-number">03</span>
+          <div><h3>Sürekli ilerleme</h3><p>Her sürüm, deneme ve düzeltmeyle gelişen uzun soluklu bir çalışma.</p></div>
+          <span class="principle-symbol">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="project section-wrap" id="project">
+      <div class="section-label"><span>03</span> / PROJE</div>
+      <div class="project-panel">
+        <div>
+          <p class="eyebrow">KAYAOS PROJECT</p>
+          <h2>Merakla<br>başladı.</h2>
+        </div>
+        <div class="project-detail">
+          <p>KayaOS'un gelişimini, kaynak kodlarını ve proje notlarını GitHub üzerinden takip edebilirsin.</p>
+          <a class="button button-light" href="https://github.com/qwertykeypadman" target="_blank" rel="noreferrer">GitHub profilini ziyaret et <span>↗</span></a>
+        </div>
+        <div class="panel-watermark">K</div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <svg class="closing-logo" viewBox="0 0 52 48" aria-hidden="true">
+        <circle cx="14" cy="12" r="10"/><circle cx="38" cy="12" r="10"/><circle cx="26" cy="36" r="10"/>
+      </svg>
+      <h2>KayaOS<span>.</span></h2>
+      <p>Bağımsız düşün. Temelden inşa et.</p>
+      <a href="#top" class="back-top">BAŞA DÖN ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> KAYAOS PROJECT</span>
+    <span>MADE WITH CURIOSITY.</span>
+    <a href="https://github.com/qwertykeypadman" target="_blank" rel="noreferrer">GITHUB ↗</a>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
