@@ -120,3 +120,44 @@ h1 span { color: #777; }
   .footer { padding: 0 6%; font-size: 7px; gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+/* KayaOS feature, screenshot and release sections */
+.features, .screenshots, .releases { padding-top: 125px; padding-bottom: 135px; border-top: 1px solid var(--line); }
+.features-heading, .screenshots-heading, .releases-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin: 48px 0 65px; }
+.features-heading h2, .screenshots-heading h2, .releases-heading h2 { font-size: clamp(44px, 6vw, 78px); line-height: .98; letter-spacing: -.08em; font-weight: 500; margin: 0; }
+.features-heading h2 span, .screenshots-heading h2 span, .releases-heading h2 span { color: #777; }
+.features-heading p, .screenshots-heading p, .releases-heading p { color: #999; max-width: 330px; font-size: 12px; line-height: 1.9; margin: 0 0 5px; }
+.feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.feature-card { min-height: 190px; padding: 28px 30px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.feature-card > span, .feature-note { font: 9px "DM Mono", monospace; letter-spacing: .1em; color: #777; }
+.feature-card h3 { font-size: 22px; letter-spacing: -.05em; margin: 32px 0 8px; font-weight: 600; }
+.feature-card p { color: #92928d; font-size: 11px; line-height: 1.8; margin: 0; }
+.feature-note { margin-top: 22px; }
+.shot-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; }
+.shot-large { grid-row: span 2; }
+.shot-placeholder { aspect-ratio: 16 / 9; background: #111; border: 1px solid #292929; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6d6d68; font: 8px "DM Mono", monospace; letter-spacing: .1em; }
+.shot-large .shot-placeholder { aspect-ratio: 1.28 / 1; }
+.shot-cross { font: 32px "Manrope", sans-serif; color: #aaa; font-weight: 200; }
+.shot-caption { display: flex; justify-content: space-between; margin-top: 12px; color: #777; font: 8px "DM Mono", monospace; letter-spacing: .08em; }
+.release-list { border-top: 1px solid var(--line); }
+.release-item { display: grid; grid-template-columns: .35fr 1.5fr .45fr; gap: 25px; align-items: start; padding: 32px 0; border-bottom: 1px solid var(--line); }
+.release-version { font-size: 30px; font-weight: 600; letter-spacing: -.07em; }
+.release-title { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.release-title h3 { font-size: 17px; margin: 0; letter-spacing: -.04em; }
+.release-status { border: 1px solid #555; padding: 5px 7px; color: #aaa; font: 8px "DM Mono", monospace; letter-spacing: .08em; }
+.release-info p { color: #92928d; font-size: 11px; line-height: 1.8; margin: 13px 0 0; }
+.release-date { color: #777; font: 8px "DM Mono", monospace; letter-spacing: .08em; text-align: right; padding-top: 8px; }
+.release-footnote { padding-top: 18px; color: #666; font: 8px "DM Mono", monospace; letter-spacing: .08em; }
+@media (max-width: 760px) {
+ .features, .screenshots, .releases { padding-top: 90px; padding-bottom: 95px; }
+ .features-heading, .screenshots-heading, .releases-heading { display: block; margin: 38px 0 45px; }
+ .features-heading p, .screenshots-heading p, .releases-heading p { margin-top: 22px; }
+ .feature-grid { grid-template-columns: 1fr; }
+ .feature-card { min-height: 155px; padding: 23px; }
+ .feature-card h3 { margin-top: 23px; }
+ .shot-grid { grid-template-columns: 1fr; gap: 25px; }
+ .shot-large { grid-row: auto; }
+ .shot-large .shot-placeholder { aspect-ratio: 16 / 9; }
+ .release-item { grid-template-columns: 55px 1fr; gap: 12px; }
+ .release-date { grid-column: 2; text-align: left; padding-top: 0; }
+}
